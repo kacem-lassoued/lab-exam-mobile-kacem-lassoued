@@ -8,15 +8,15 @@ A modern Android quiz game developed in Kotlin using Jetpack Compose that challe
 
 ### Key Features
 
-- 🖼️ **Visual Quiz Format**: Image-based questions for engaging gameplay
-- ⏱️ **Timed Questions**: Difficulty-dependent time limits (Easy: 20s, Medium: 15s, Hard: 10s)
-- 🎯 **Scoring System**: Earn points based on difficulty level
+-  **Visual Quiz Format**: Image-based questions for engaging gameplay
+-  **Timed Questions**: Difficulty-dependent time limits (Easy: 20s, Medium: 15s, Hard: 10s)
+-  **Scoring System**: Earn points based on difficulty level
   - Easy: 10 points
   - Medium: 20 points
   - Hard: 30 points
-- 📚 **Educational Content**: Learn about Tunisian Roman monuments
-- 🎨 **Modern UI**: Built with Material Design 3 and Jetpack Compose
-- 🏗️ **Clean Architecture**: MVVM pattern with reactive state management
+-  **Educational Content**: Learn about Tunisian Roman monuments
+-  **Modern UI**: Built with Material Design 3 and Jetpack Compose
+-  **Clean Architecture**: MVVM pattern with reactive state management
 
 ## 🛠️ Technologies Used
 
@@ -38,14 +38,14 @@ A modern Android quiz game developed in Kotlin using Jetpack Compose that challe
 - **Espresso** - UI automation testing
 - **Compose UI Testing Framework** - Compose-specific testing
 
-## 📋 Prerequisites
+##  Prerequisites
 
 - Android Studio (latest version)
 - Java Development Kit (JDK) 11 or higher
 - Android SDK with minimum API 24
 - Gradle 8.0 or higher
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### 1. Clone the Repository
 
@@ -82,7 +82,7 @@ Or use Android Studio's "Run" button (Shift + F10).
 - **Phone RAM**: 2GB minimum (4GB recommended)
 - **Screen Size**: 4.5 inches minimum
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 ProjetMobileKacemLassoued/
@@ -132,7 +132,7 @@ ProjetMobileKacemLassoued/
 └── local.properties                          # Local SDK path (not committed)
 ```
 
-## 🏗️ Architecture
+##  Architecture
 
 ### Design Pattern: MVVM (Model-View-ViewModel)
 
@@ -174,7 +174,7 @@ data class QuizUiState(
 )
 ```
 
-## 🎮 Gameplay Flow
+##  Gameplay Flow
 
 1. **Splash Screen** → Auto-advances to main menu
 2. **Main Menu** → User selects "Start Quiz"
@@ -191,7 +191,7 @@ data class QuizUiState(
 | Medium| 15 seconds    | 20 points            |
 | Hard  | 10 seconds    | 30 points            |
 
-## 🖼️ Assets
+##  Assets
 
 ### Image Resources
 
@@ -234,7 +234,7 @@ The project includes tests for:
 - Navigation flows
 - UI interactions
 
-## 🔧 Build Configuration
+##  Build Configuration
 
 ### Compile Specifications
 - **Compile SDK**: 36
@@ -247,18 +247,18 @@ The project includes tests for:
 - **Jetpack Compose**: Enabled
 - **Code Shrinking**: Disabled (for debug builds)
 
-## 📱 Supported Devices
+##  Supported Devices
 
 - **Android Versions**: 7.0 (API 24) - 16.0 (API 36)
 - **Screen Sizes**: 4.5" - 6.7" (optimized for phones)
 - **Orientations**: Portrait (primary), Landscape (adaptive)
 - **Languages**: English, with internationalization support ready
 
-## 🔒 Permissions
+##  Permissions
 
 The app requests no dangerous permissions. It only requires standard app permissions defined in `AndroidManifest.xml`.
 
-## 🚀 Performance Optimization
+##  Performance Optimization
 
 - **Image Format**: WebP for reduced file sizes
 - **Lazy Composition**: Compose only renders visible UI
@@ -285,58 +285,20 @@ The app requests no dangerous permissions. It only requires standard app permiss
 - [ ] Firebase integration
 - [ ] Performance monitoring
 
-## 🐛 Known Issues
+##  Known Issues
 
 Currently, there are no known critical issues. Please report any bugs encountered.
 
-## 🤝 Contributing
 
-Contributions are welcome! To contribute:
 
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-## 📝 Code Style
-
-The project follows:
-- Kotlin naming conventions
-- Google's Android Kotlin Style Guide
-- Material Design guidelines
-- Clean Code principles
-
-## 📄 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-## 👤 Author
+##  Author
 
 **Kacem Lassoued**
 - Created: May 6, 2026
 - Educational Project for Mobile Development Course
 
-## 📞 Support and Contact
 
-For questions or support:
-- 📧 Email: kacem.lassoued@example.com
-- 💬 GitHub Issues: Report bugs and request features
 
-## 🙏 Acknowledgments
-
-- Android development community
-- Jetpack Compose team for excellent documentation
-- Material Design team for design guidelines
-- Tunisia's Ministry of Culture for historical data
-
-## 📚 References and Resources
-
-- [Android Developer Documentation](https://developer.android.com)
-- [Jetpack Compose Documentation](https://developer.android.com/jetpack/compose)
-- [Material Design 3](https://m3.material.io)
-- [Kotlin Coroutines](https://kotlinlang.org/docs/coroutines-overview.html)
-- [MVVM Architecture Pattern](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel)
 
 ---
 
